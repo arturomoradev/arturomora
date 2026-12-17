@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dusk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arturo Mora · Portafolio</title>
+  <meta name="description" content="Arturo Mora. Administración, finanzas y tecnología. Portafolio personal.">
+  <meta property="og:title" content="Arturo Mora · Portafolio">
+  <meta property="og:description" content="Administración, finanzas y tecnología.">
+  <meta property="og:image" content="assets/og.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1b1f3a">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="nav" id="top">
+    <a class="brand" href="#top" aria-label="Inicio">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>arturo<span class="accent">.mora</span></span>
+    </a>
+    <nav aria-label="Principal">
+      <ul class="nav-links">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#trayectoria">Trayectoria</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar a modo día">
+      <span class="sun" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <canvas class="sky" id="sky" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> Disponible para nuevas oportunidades</p>
+          <h1 class="title">
+            Hola, soy<br>Arturo<span class="caret" aria-hidden="true"></span>
+          </h1>
+          <p class="lead">
+            Trabajo donde se cruzan la <strong>administración</strong>, las <strong>finanzas</strong> y la <strong>tecnología</strong>.
+            Me gusta ordenar números, procesos e ideas hasta que funcionan solos.
+          </p>
+          <p class="typer" aria-live="polite"><span class="prompt">&gt;</span> <span id="typer">gestión financiera</span><span class="blink">_</span></p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#sobre-mi">Conóceme <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost" href="#contacto">Hablemos</a>
+          </div>
+        </div>
+
+        <figure class="portrait">
+          <div class="bubble" aria-hidden="true">
+            <span class="bubble-text" id="bubble">¡Hola!</span>
+          </div>
+          <div class="frame">
+            <picture>
+              <source srcset="assets/arturo.webp" type="image/webp">
+              <img src="assets/arturo.jpg" width="1024" height="1024" alt="Ilustración pixel art de Arturo trabajando con su portátil en un escritorio con lámpara, planta y café, al atardecer.">
+            </picture>
+          </div>
+          <figcaption class="tag">★ Administración y Finanzas</figcaption>
+        </figure>
+      </div>
+      <div class="ground" aria-hidden="true"></div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section class="section" id="sobre-mi">
+      <div class="container two-col">
+        <div>
+          <p class="kicker">01 · Sobre mí</p>
+          <h2>Ordenado con los números, curioso con todo lo demás</h2>
+        </div>
+        <div class="prose">
+          <p>
+            Soy Arturo, estudiante de <strong>Técnico Superior en Administración y Finanzas</strong>.
+            Me interesa entender cómo funciona una empresa por dentro: su contabilidad, su tesorería,
+            sus procesos y las herramientas que hacen que todo encaje.
+          </p>
+          <p>
+            Fuera del aula me gusta la tecnología y construir cosas propias, como esta web.
+            Busco un sitio donde aportar rigor, aprender rápido y automatizar lo que se repite.
+          </p>
+          <ul class="facts">
+            <li><span class="ico ico-pin" aria-hidden="true"></span>España</li>
+            <li><span class="ico ico-lang" aria-hidden="true"></span>Español · Inglés</li>
+            <li><span class="ico ico-coffee" aria-hidden="true"></span>Funciona con café</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="section alt" id="habilidades">
+      <div class="container">
+        <p class="kicker">02 · Habilidades</p>
+        <h2>Hoja de personaje</h2>
+        <div class="sheet">
+          <div class="card stats">
+            <h3>Estadísticas</h3>
+            <ul class="bars">
+              <li style="--v:90"><span>Contabilidad</span><i></i></li>
+              <li style="--v:85"><span>Excel y hojas de cálculo</span><i></i></li>
+              <li style="--v:80"><span>Gestión financiera</span><i></i></li>
+              <li style="--v:75"><span>Fiscalidad</span><i></i></li>
+              <li style="--v:70"><span>Recursos humanos</span><i></i></li>
+              <li style="--v:65"><span>Web y herramientas digitales</span><i></i></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Inventario</h3>
+            <ul class="chips">
+              <li>Excel</li><li>Google Sheets</li><li>ERP</li><li>Contaplus / A3</li>
+              <li>Word</li><li>PowerPoint</li><li>HTML y CSS</li><li>Git y GitHub</li><li>IA aplicada</li>
+            </ul>
+            <h3 class="mt">Habilidades pasivas</h3>
+            <ul class="chips soft">
+              <li>Organización</li><li>Trabajo en equipo</li><li>Comunicación</li>
+              <li>Atención al detalle</li><li>Aprendizaje rápido</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAYECTORIA -->
+    <section class="section" id="trayectoria">
+      <div class="container">
+        <p class="kicker">03 · Trayectoria</p>
+        <h2>Mapa de niveles</h2>
+        <ol class="timeline">
+          <li>
+            <span class="when">Actualidad</span>
+            <h3>CFGS Administración y Finanzas</h3>
+            <p>Contabilidad, gestión financiera, fiscalidad, recursos humanos y simulación empresarial.</p>
+          </li>
+          <li>
+            <span class="when">Proyecto</span>
+            <h3>Proyecto Integrador · ThaiLoko</h3>
+            <p>Plan de empresa completo para un negocio de restauración: estudio de mercado, plan económico-financiero y organización.</p>
+          </li>
+          <li>
+            <span class="when">Próximamente</span>
+            <h3>Prácticas en empresa</h3>
+            <p>Siguiente nivel: aplicar todo lo aprendido en un entorno real.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section alt" id="proyectos">
+      <div class="container">
+        <p class="kicker">04 · Proyectos</p>
+        <h2>Misiones completadas</h2>
+        <div class="grid">
+          <article class="card project">
+            <div class="project-icon i-chart" aria-hidden="true"></div>
+            <h3>ThaiLoko</h3>
+            <p>Plan de empresa de un restaurante tailandés: viabilidad, previsiones y estructura.</p>
+            <span class="badge">Plan de empresa</span>
+          </article>
+          <article class="card project">
+            <div class="project-icon i-office" aria-hidden="true"></div>
+            <h3>Simulación empresarial</h3>
+            <p>Gestión de una empresa simulada: compras, ventas, facturación y cierre contable.</p>
+            <span class="badge">Gestión</span>
+          </article>
+          <article class="card project">
+            <div class="project-icon i-code" aria-hidden="true"></div>
+            <h3>Esta web</h3>
+            <p>Portafolio en pixel art hecho a medida y publicado con GitHub Pages.</p>
+            <a class="badge link" href="https://github.com/arturomoradev/arturomora" target="_blank" rel="noopener">Ver código ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section contact" id="contacto">
+      <div class="container center">
+        <p class="kicker">05 · Contacto</p>
+        <h2>¿Empezamos una partida?</h2>
+        <p class="lead narrow">Si tienes una oportunidad, una pregunta o simplemente quieres saludar, escríbeme.</p>
+        <div class="cta center">
+          <a class="btn btn-primary" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/arturomoradev" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> Arturo Mora · Hecho a mano, píxel a píxel.</p>
+    <a href="#top" class="up">Volver arriba ↑</a>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
